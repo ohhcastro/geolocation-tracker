@@ -1,0 +1,10 @@
+node_modules/
+locations.json
+npm-debug.log
+.DS_Store
+*.log
+.env
+.vscode/
+.idea/
+dist/
+build/
